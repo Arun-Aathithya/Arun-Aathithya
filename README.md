@@ -54,6 +54,16 @@ I'm a third-year Computer Science Engineering student at **Dhaanish Ahmed Colleg
 - Polishing my projects with documentation, screenshots and tests
 - Strengthening data structures, algorithms and problem solving ([LeetCode practice](https://github.com/Arun-Aathithya/Leet-Code))
 
+## GitHub activity
+
+<div align="center">
+
+[![GitHub streak](https://streak-stats.demolab.com?user=Arun-Aathithya&theme=transparent&hide_border=true&date_format=j%20M%5B%20Y%5D)](https://github.com/Arun-Aathithya)
+
+[![GitHub stats](https://github-readme-stats.vercel.app/api?username=Arun-Aathithya&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9)](https://github.com/Arun-Aathithya)
+
+</div>
+
 ## Connect
 
 - LinkedIn: [arun-aathithya-676297329](https://www.linkedin.com/in/arun-aathithya-676297329)
