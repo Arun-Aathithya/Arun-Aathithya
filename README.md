@@ -9,7 +9,7 @@ Java / Spring Boot backends · React and Flutter frontends · IoT systems
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arun-aathithya-676297329)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arunaathithya2007@gmail.com)
-![Open to work](https://img.shields.io/badge/Open%20to%20Work-Software%20Developer%20%7C%20Full--Stack-2ea44f?style=for-the-badge)
+![Open to work](https://img.shields.io/badge/Open%20to-Internships%20%7C%20Full--Stack-2ea44f?style=for-the-badge)
 
 </div>
 
@@ -17,12 +17,12 @@ Java / Spring Boot backends · React and Flutter frontends · IoT systems
 
 ## About me
 
-I'm an engineering graduate from **Dhaanish Ahmed College of Engineering** who likes taking a product from idea to a working system: database, API, user interface and, when needed, the hardware. I prefer clean, explainable solutions over buzzwords, and I ship projects end to end.
+I'm a third-year Computer Science Engineering student at **Dhaanish Ahmed College of Engineering** who likes taking a product from idea to a working system: database, API, user interface and, when needed, the hardware. I prefer clean, explainable solutions over buzzwords, and I ship projects end to end.
 
 - Building full-stack systems with **Spring Boot, MySQL and React**
 - Building **IoT + AI** projects that connect real sensors to live dashboards
 - Competed in **Hack-AI-Thon 2.0** and built the prototype for our entry
-- Looking for a **Software Developer / Full-Stack** role in Chennai (on-site, hybrid or remote)
+- Looking for **internship and Software Developer / Full-Stack** opportunities in Chennai (on-site, hybrid or remote)
 
 ## Tech stack
 
@@ -53,6 +53,16 @@ I'm an engineering graduate from **Dhaanish Ahmed College of Engineering** who l
 
 - Polishing my projects with documentation, screenshots and tests
 - Strengthening data structures, algorithms and problem solving ([LeetCode practice](https://github.com/Arun-Aathithya/Leet-Code))
+
+## GitHub activity
+
+<div align="center">
+
+[![GitHub streak](https://streak-stats.demolab.com?user=Arun-Aathithya&theme=transparent&hide_border=true&date_format=j%20M%5B%20Y%5D)](https://github.com/Arun-Aathithya)
+
+[![GitHub stats](https://github-readme-stats.vercel.app/api?username=Arun-Aathithya&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9)](https://github.com/Arun-Aathithya)
+
+</div>
 
 ## Connect
 
